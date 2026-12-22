@@ -1,0 +1,33 @@
+device,site,model,role,address_or_method
+HQ-R,HQ,2911,Site routing and DHCP relay,Gi0/0.10=10.10.0.1/27; Gi0/0.20=10.10.0.33/27; Gi0/0.30=10.10.0.65/27; Gi0/0.99=10.10.0.97/28; Gi0/1=10.10.254.1/29
+HQ-SW,HQ,2960-24TT,Local access switch,VLAN99=10.10.0.98/28; default gateway 10.10.0.97
+HQ-PC01,HQ,PC-PT,Staff workstation,DHCP / VLAN 10
+HQ-PC02,HQ,PC-PT,Staff workstation,DHCP / VLAN 10
+HQ-PC03,HQ,PC-PT,Staff workstation,DHCP / VLAN 10
+HQ-PC04,HQ,PC-PT,Staff workstation,DHCP / VLAN 10
+HQ-PC05,HQ,PC-PT,Staff workstation,DHCP / VLAN 10
+HQ-PC06,HQ,PC-PT,Staff workstation,DHCP / VLAN 10
+HQ-IT01,HQ,PC-PT,IT administration workstation,DHCP / VLAN 20
+HQ-IT02,HQ,PC-PT,IT administration workstation,DHCP / VLAN 20
+HQ-DHCP,HQ,Server-PT,DHCP service,10.10.0.66/27; gateway 10.10.0.65; DNS 10.10.0.67
+HQ-DNS,HQ,Server-PT,DNS service,10.10.0.67/27; gateway 10.10.0.65; DNS 10.10.0.67
+HQ-FILE,HQ,Server-PT,FILE service,10.10.0.68/27; gateway 10.10.0.65; DNS 10.10.0.67
+BR1-R,BR1,2911,Site routing and DHCP relay,Gi0/0.10=10.10.1.1/27; Gi0/0.99=10.10.1.97/28; Gi0/1=10.10.254.2/29
+BR1-SW,BR1,2960-24TT,Local access switch,VLAN99=10.10.1.98/28; default gateway 10.10.1.97
+BR1-PC01,BR1,PC-PT,Staff workstation,DHCP / VLAN 10
+BR1-PC02,BR1,PC-PT,Staff workstation,DHCP / VLAN 10
+BR1-PC03,BR1,PC-PT,Staff workstation,DHCP / VLAN 10
+BR1-PC04,BR1,PC-PT,Staff workstation,DHCP / VLAN 10
+BR2-R,BR2,2911,Site routing and DHCP relay,Gi0/0.10=10.10.2.1/27; Gi0/0.99=10.10.2.97/28; Gi0/1=10.10.254.3/29
+BR2-SW,BR2,2960-24TT,Local access switch,VLAN99=10.10.2.98/28; default gateway 10.10.2.97
+BR2-PC01,BR2,PC-PT,Staff workstation,DHCP / VLAN 10
+BR2-PC02,BR2,PC-PT,Staff workstation,DHCP / VLAN 10
+BR2-PC03,BR2,PC-PT,Staff workstation,DHCP / VLAN 10
+BR2-PC04,BR2,PC-PT,Staff workstation,DHCP / VLAN 10
+BR3-R,BR3,2911,Site routing and DHCP relay,Gi0/0.10=10.10.3.1/27; Gi0/0.99=10.10.3.97/28; Gi0/1=10.10.254.4/29
+BR3-SW,BR3,2960-24TT,Local access switch,VLAN99=10.10.3.98/28; default gateway 10.10.3.97
+BR3-PC01,BR3,PC-PT,Staff workstation,DHCP / VLAN 10
+BR3-PC02,BR3,PC-PT,Staff workstation,DHCP / VLAN 10
+BR3-PC03,BR3,PC-PT,Staff workstation,DHCP / VLAN 10
+BR3-PC04,BR3,PC-PT,Staff workstation,DHCP / VLAN 10
+MAN-SW,MAN,2960-24TT,Provider transport abstraction,No management IP; VLAN 200 Layer 2 only
