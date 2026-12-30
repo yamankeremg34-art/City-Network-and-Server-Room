@@ -9,6 +9,7 @@ This academic project presents the design and simulation of a metropolitan area 
 | Location | Description |
 | --- | --- |
 | [Thesis/Final-Thesis-City-Network-and-Server-Room.docx](thesis/Final-Thesis-City-Network-and-Server-Room.docx) | Completed thesis, including literature review, methodology, network design, implementation, testing, conclusions and references. |
+| [Thesis/Final-Thesis-City-Network-and-Server-Room.pdf](thesis/Final-Thesis-City-Network-and-Server-Room.pdf) | Completed thesis, including literature review, methodology, network design, implementation, testing, conclusions and references. |
 | [Thesis/Thesis-Initial-Introduction.docx](thesis/Thesis-Initial-Introduction.docx) | Original introductory document and project scope. |
 | [simulation/City-Network.pkt](simulation/City-Network.pkt) | Cisco Packet Tracer simulation. |
 | `design/` | Device inventory, IP addressing, physical links, DHCP pools and static routing plans. |
